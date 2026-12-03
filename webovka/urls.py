@@ -25,5 +25,5 @@ from main import views as main_views
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('', main_views.index),
-    path('best/', main_views.index),
+    path('best/', main_views.index2),
     ]
